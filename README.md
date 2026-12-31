@@ -1,6 +1,6 @@
 # agentic
 
-[![skills.sh](https://skills.sh/b/kriptonian1/agentic)](https://skills.sh/kriptonian1/agentic)
+[![skills.sh](https://img.shields.io/badge/skills.sh-kriptonian1%2Fagentic-black)](https://skills.sh/kriptonian1/agentic)
 
 My toolbox for Claude Code: skills, agents and software factories, packaged as one plugin.
 
