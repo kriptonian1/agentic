@@ -6,8 +6,8 @@ disable-model-invocation: true
 
 # Setup
 
-Merge the files in `${CLAUDE_PLUGIN_ROOT}/dotfiles` into the user's Claude config folder: `$CLAUDE_CONFIG_DIR` if set,
-otherwise `~/.claude`. Never edit the files in `dotfiles`.
+Merge the files in `dotfiles/`, next to this SKILL.md, into the user's Claude config folder: `$CLAUDE_CONFIG_DIR` if
+set, otherwise `~/.claude`. Never edit the files in `dotfiles`.
 
 1. **Compare.** Read each source file and its target. The targets are `CLAUDE.md`, `settings.json` and
    `statusline-command.sh`. In `settings.json`, look only at the keys the source has: the rest may hold private values.

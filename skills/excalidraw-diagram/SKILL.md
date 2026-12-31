@@ -29,12 +29,14 @@ everything mechanical and error-prone; your script only describes *layout*.
 
 ## Quickstart
 
+`<skill-dir>` below is the folder that holds this SKILL.md.
+
 1. Read the worked example — [`references/example_generator.py`](references/example_generator.py).
    It is the canonical shape: a lane of boxes with real symbol names, a
    datastore cylinder, arrows, and a plain-English flow panel beside it.
 2. Copy it to a throwaway path (e.g. the scratchpad, or a `_gen_<slug>.py` next
    to where the diagram will live), point its `sys.path.insert` at
-   `${CLAUDE_SKILL_DIR}/scripts`, and rewrite `build()` with your boxes, labels,
+   `<skill-dir>/scripts`, and rewrite `build()` with your boxes, labels,
    and arrows.
 3. Run your copy, writing the `.excalidraw` wherever this repo keeps diagrams:
 
@@ -46,7 +48,7 @@ everything mechanical and error-prone; your script only describes *layout*.
    an arrow crosses a text box, it raises and writes nothing. Fix the layout and
    re-run until it prints `... fit + no-collision verified`. (To preview the
    scaffold end-to-end first, run the example itself:
-   `python3 ${CLAUDE_SKILL_DIR}/references/example_generator.py /tmp/example.excalidraw`.)
+   `python3 <skill-dir>/references/example_generator.py /tmp/example.excalidraw`.)
 4. Delete the throwaway generator (the guidance is "throwaway script" — the
    `.excalidraw` is the artifact we keep). If the repo indexes its docs, add the
    one-line entry there too. Check the project guide (e.g. `CLAUDE.md`) for where
@@ -55,7 +57,7 @@ everything mechanical and error-prone; your script only describes *layout*.
 You can sanity-check the smoke demo any time:
 
 ```bash
-python3 ${CLAUDE_SKILL_DIR}/scripts/excalidraw_gen.py /tmp/demo.excalidraw
+python3 <skill-dir>/scripts/excalidraw_gen.py /tmp/demo.excalidraw
 ```
 
 ## The scaffold API
