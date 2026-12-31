@@ -1,0 +1,12 @@
+{
+  "name": "kriptonian",
+  "description": "Kriptonian's toolbox for Claude Code",
+  "owner": { "name": "Sawan Bhattacharya" },
+  "plugins": [
+    {
+      "name": "kriptonian",
+      "source": "./",
+      "description": "Kriptonian's toolbox of skills, agents and software factories for Claude Code"
+    }
+  ]
+}

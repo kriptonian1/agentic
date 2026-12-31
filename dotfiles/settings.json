@@ -1,0 +1,51 @@
+{
+  "model": "opus[1m]",
+  "effortLevel": "xhigh",
+  "modelSettings": {
+    "claude-opus-5-5": {
+      "effortLevel": "high"
+    }
+  },
+  "autoMemoryEnabled": false,
+  "theme": "dark",
+  "editorMode": "normal",
+  "statusLine": {
+    "type": "command",
+    "command": "bash ~/.claude/statusline-command.sh"
+  },
+  "enabledPlugins": {
+    "figma@claude-plugins-official": true,
+    "understand-anything@understand-anything": true,
+    "ponytail@ponytail": true,
+    "swift-lsp@claude-plugins-official": true,
+    "firebase@firebase": true,
+    "clangd-lsp@claude-plugins-official": true,
+    "imagekit-plugin@imagekit-tools": true
+  },
+  "extraKnownMarketplaces": {
+    "understand-anything": {
+      "source": {
+        "source": "github",
+        "repo": "Egonex-AI/Understand-Anything"
+      }
+    },
+    "ponytail": {
+      "source": {
+        "source": "github",
+        "repo": "DietrichGebert/ponytail"
+      }
+    },
+    "firebase": {
+      "source": {
+        "source": "github",
+        "repo": "firebase/firebase-tools"
+      }
+    },
+    "imagekit-tools": {
+      "source": {
+        "source": "github",
+        "repo": "imagekit-developer/skills"
+      }
+    }
+  }
+}

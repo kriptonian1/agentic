@@ -1,0 +1,7 @@
+{
+  "name": "kriptonian",
+  "description": "Kriptonian's toolbox of skills, agents and software factories for Claude Code",
+  "author": { "name": "Sawan Bhattacharya", "url": "https://github.com/kriptonian1" },
+  "repository": "https://github.com/kriptonian1/agentic",
+  "license": "MIT"
+}
