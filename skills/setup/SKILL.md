@@ -1,6 +1,6 @@
 ---
 name: setup
-description: Install Kriptonian's personal Claude Code config (global CLAUDE.md, settings and statusline) on this machine.
+description: Install Kriptonian's personal Claude Code config (global CLAUDE.md, settings and statusline) and chosen third-party skills on this machine.
 disable-model-invocation: true
 ---
 
@@ -22,4 +22,8 @@ set, otherwise `~/.claude`. Never edit the files in `dotfiles`.
      command to match.
 5. **Verify.** Check that `settings.json` parses with `jq`, and pipe `{}` into the statusline script to check that it runs.
    The statusline needs `jq`; if it is missing, tell the user how to install it.
-6. **Report** what changed and where the backups are, and tell the user to restart Claude Code.
+6. **Offer the third-party skills.** Run `npx -y github:kriptonian1/agentic --list` and show every skill, including which
+   are already installed. Ask which to install: all, some, all except a few, or none. Then run the same command with
+   `--all`, the chosen names, or `--except` and the names to skip. Always pass one of these, because the menu it shows
+   without them needs a real terminal. Never install without an answer.
+7. **Report** what changed and where the backups are, and tell the user to restart Claude Code.

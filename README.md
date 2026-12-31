@@ -39,11 +39,31 @@ Add `-g` to install for every project instead of the current one.
 
 Installing never applies my config. Only running `setup` does. The statusline needs `jq`.
 
+## Third-party skills I use
+
+These aren't copied here. This opens a menu where you tick the ones you want:
+
+```
+npx github:kriptonian1/agentic
+```
+
+Or skip the menu:
+
+```
+npx github:kriptonian1/agentic --all
+npx github:kriptonian1/agentic caveman unslop     # only these
+npx github:kriptonian1/agentic --except voltra    # all but these
+npx skills update -g                              # upgrade later
+```
+
+To add or drop one, edit `SOURCES` in `bin/install.mjs`.
+
 ## Layout
 
 - `skills/<name>/SKILL.md`: one folder per skill
 - `agents/<name>.md`: subagents, added with the first one
 - `factories/`: software factories
+- `bin/install.mjs`: installer for the third-party skills
 - `skills/setup/dotfiles/`: global `CLAUDE.md`, settings and statusline
 
 ## Develop
@@ -51,6 +71,7 @@ Installing never applies my config. Only running `setup` does. The statusline ne
 ```
 claude --plugin-dir .
 claude plugin validate .
+npm test
 ```
 
 ## License
